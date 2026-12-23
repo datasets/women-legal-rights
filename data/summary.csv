@@ -1,0 +1,191 @@
+country,iso3,region,income_group,un_member,score_1970,latest_score,change_since_1970,latest_yes_answers
+Afghanistan,AFG,South Asia,Low income,true,26.25,3.125,-23.125,1
+Albania,ALB,Europe & Central Asia,Upper middle income,true,59.375,91.25,31.875,32
+Algeria,DZA,Middle East & North Africa,Upper middle income,true,30,60.625,30.625,21
+Angola,AGO,Sub-Saharan Africa,Lower middle income,true,30.625,76.25,45.625,27
+Antigua and Barbuda,ATG,Latin America & Caribbean,High income,true,51.875,71.25,19.375,25
+Argentina,ARG,Latin America & Caribbean,Upper middle income,true,30.625,82.5,51.875,29
+Armenia,ARM,Europe & Central Asia,Upper middle income,true,55.625,90.625,35,32
+Australia,AUS,High income: OECD,High income,true,54.375,96.875,42.5,34
+Austria,AUT,High income: OECD,High income,true,41.25,96.875,55.625,34
+Azerbaijan,AZE,Europe & Central Asia,Upper middle income,true,55.625,85,29.375,30
+"Bahamas, The",BHS,Latin America & Caribbean,High income,true,50,81.25,31.25,28
+Bahrain,BHR,Middle East & North Africa,High income,true,20.625,65,44.375,22
+Bangladesh,BGD,South Asia,Lower middle income,true,35,49.375,14.375,17
+Barbados,BRB,Latin America & Caribbean,High income,true,60,80,20,28
+Belarus,BLR,Europe & Central Asia,Upper middle income,true,55.625,75.625,20,27
+Belgium,BEL,High income: OECD,High income,true,41.25,100,58.75,35
+Belize,BLZ,Latin America & Caribbean,Upper middle income,true,51.25,80,28.75,28
+Benin,BEN,Sub-Saharan Africa,Lower middle income,true,28.125,83.75,55.625,29
+Bhutan,BTN,South Asia,Lower middle income,true,55,75,20,26
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,true,36.875,88.75,51.875,31
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,true,58.125,81.875,23.75,29
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,true,20,66.875,46.875,23
+Brazil,BRA,Latin America & Caribbean,Upper middle income,true,31.25,81.875,50.625,29
+Brunei Darussalam,BRN,East Asia & Pacific,High income,true,38.75,53.125,14.375,18
+Bulgaria,BGR,Europe & Central Asia,High income,true,65,90.625,25.625,32
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,true,48.125,85.625,37.5,30
+Burundi,BDI,Sub-Saharan Africa,Low income,true,45,76.25,31.25,26
+Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income,true,36.875,86.25,49.375,30
+Cambodia,KHM,East Asia & Pacific,Lower middle income,true,51.875,84.375,32.5,29
+Cameroon,CMR,Sub-Saharan Africa,Lower middle income,true,45.625,60,14.375,21
+Canada,CAN,High income: OECD,High income,true,63.75,100,36.25,35
+Central African Republic,CAF,Sub-Saharan Africa,Low income,true,42.5,77.5,35,27
+Chad,TCD,Sub-Saharan Africa,Low income,true,39.375,66.25,26.875,23
+Chile,CHL,High income: OECD,High income,true,33.75,80,46.25,28
+China,CHN,East Asia & Pacific,Upper middle income,true,56.875,78.125,21.25,28
+Colombia,COL,Latin America & Caribbean,Upper middle income,true,51.25,84.375,33.125,30
+Comoros,COM,Sub-Saharan Africa,Lower middle income,true,35.625,65,29.375,22
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income,true,23.125,78.75,55.625,27
+"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income,true,40,61.25,21.25,21
+Costa Rica,CRI,Latin America & Caribbean,High income,true,55,91.875,36.875,32
+Croatia,HRV,Europe & Central Asia,High income,true,58.125,93.75,35.625,33
+Cyprus,CYP,Europe & Central Asia,High income,true,60,96.875,36.875,34
+Czechia,CZE,High income: OECD,High income,true,64.375,93.75,29.375,33
+Côte d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income,true,45.625,95,49.375,33
+Denmark,DNK,High income: OECD,High income,true,71.25,100,28.75,35
+Djibouti,DJI,Middle East & North Africa,Lower middle income,true,43.75,71.25,27.5,24
+Dominica,DMA,Latin America & Caribbean,Upper middle income,true,45.625,62.5,16.875,22
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,true,37.5,86.25,48.75,30
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,true,34.375,92.5,58.125,32
+"Egypt, Arab Rep.",EGY,Middle East & North Africa,Lower middle income,true,29.375,61.875,32.5,21
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,true,52.5,88.75,36.25,31
+Equatorial Guinea,GNQ,Sub-Saharan Africa,Upper middle income,true,31.875,58.125,26.25,20
+Eritrea,ERI,Sub-Saharan Africa,Low income,true,50.625,69.375,18.75,24
+Estonia,EST,High income: OECD,High income,true,55.625,97.5,41.875,34
+Eswatini,SWZ,Sub-Saharan Africa,Lower middle income,true,26.875,46.25,19.375,16
+Ethiopia,ETH,Sub-Saharan Africa,,true,50.625,80,29.375,28
+Fiji,FJI,East Asia & Pacific,Upper middle income,true,51.25,83.125,31.875,29
+Finland,FIN,High income: OECD,High income,true,65.625,97.5,31.875,34
+France,FRA,High income: OECD,High income,true,53.75,100,46.25,35
+Gabon,GAB,Sub-Saharan Africa,Upper middle income,true,43.125,91.875,48.75,32
+"Gambia, The",GMB,Sub-Saharan Africa,Low income,true,44.375,72.5,28.125,25
+Georgia,GEO,Europe & Central Asia,Upper middle income,true,55.625,88.125,32.5,31
+Germany,DEU,High income: OECD,High income,true,62.5,100,37.5,35
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,true,46.25,80.625,34.375,28
+Greece,GRC,High income: OECD,High income,true,43.75,100,56.25,35
+Grenada,GRD,Latin America & Caribbean,Upper middle income,true,45.625,80.625,35,28
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,true,49.375,73.75,24.375,26
+Guinea,GIN,Sub-Saharan Africa,Lower middle income,true,41.25,76.25,35,26
+Guinea-Bissau,GNB,Sub-Saharan Africa,Low income,true,28.125,51.875,23.75,18
+Guyana,GUY,Latin America & Caribbean,High income,true,60.625,89.375,28.75,31
+Haiti,HTI,Latin America & Caribbean,Lower middle income,true,37.5,61.25,23.75,21
+Honduras,HND,Latin America & Caribbean,Lower middle income,true,48.75,75,26.25,26
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,false,59.375,91.875,32.5,32
+Hungary,HUN,High income: OECD,High income,true,66.875,93.75,26.875,33
+Iceland,ISL,High income: OECD,High income,true,66.25,97.5,31.25,34
+India,IND,South Asia,Lower middle income,true,49.375,71.25,21.875,25
+Indonesia,IDN,East Asia & Pacific,Upper middle income,true,20.625,70.625,50,24
+"Iran, Islamic Rep.",IRN,Middle East & North Africa,Upper middle income,true,29.375,31.25,1.875,11
+Iraq,IRQ,Middle East & North Africa,Upper middle income,true,26.875,50.625,23.75,17
+Ireland,IRL,High income: OECD,High income,true,55,100,45,35
+Israel,ISR,High income: OECD,High income,true,57.5,80.625,23.125,28
+Italy,ITA,High income: OECD,High income,true,48.75,97.5,48.75,34
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,true,48.75,74.375,25.625,26
+Japan,JPN,High income: OECD,High income,true,62.5,81.25,18.75,29
+Jordan,JOR,Middle East & North Africa,Lower middle income,true,20.625,61.875,41.25,21
+Kazakhstan,KAZ,Europe & Central Asia,Upper middle income,true,55.625,75.625,20,27
+Kenya,KEN,Sub-Saharan Africa,Lower middle income,true,46.25,83.75,37.5,29
+Kiribati,KIR,East Asia & Pacific,Lower middle income,true,46.25,76.25,30,26
+"Korea, Rep.",KOR,High income: OECD,High income,true,38.125,88.125,50,31
+Kosovo,XKX,Europe & Central Asia,Upper middle income,false,67.5,91.875,24.375,32
+Kuwait,KWT,Middle East & North Africa,High income,true,23.125,41.25,18.125,14
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,true,55.625,86.25,30.625,30
+Lao PDR,LAO,East Asia & Pacific,Lower middle income,true,34.375,82.5,48.125,29
+Latvia,LVA,High income: OECD,High income,true,53.125,100,46.875,35
+Lebanon,LBN,Middle East & North Africa,Lower middle income,true,44.375,58.75,14.375,20
+Lesotho,LSO,Sub-Saharan Africa,Lower middle income,true,28.75,90,61.25,31
+Liberia,LBR,Sub-Saharan Africa,Low income,true,43.75,81.25,37.5,28
+Libya,LBY,Middle East & North Africa,Upper middle income,true,36.25,50,13.75,17
+Lithuania,LTU,High income: OECD,High income,true,55.625,93.75,38.125,33
+Luxembourg,LUX,High income: OECD,High income,true,40,100,60,35
+Madagascar,MDG,Sub-Saharan Africa,Low income,true,37.5,81.25,43.75,28
+Malawi,MWI,Sub-Saharan Africa,Low income,true,42.5,80,37.5,28
+Malaysia,MYS,East Asia & Pacific,Upper middle income,true,41.875,60.625,18.75,21
+Maldives,MDV,South Asia,Upper middle income,true,44.375,73.75,29.375,25
+Mali,MLI,Sub-Saharan Africa,Low income,true,41.25,72.5,31.25,25
+Malta,MLT,Middle East & North Africa,High income,true,35,91.25,56.25,32
+Marshall Islands,MHL,East Asia & Pacific,Upper middle income,true,53.75,65.625,11.875,22
+Mauritania,MRT,Sub-Saharan Africa,Lower middle income,true,39.375,51.25,11.875,17
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,true,43.75,89.375,45.625,31
+Mexico,MEX,Latin America & Caribbean,Upper middle income,true,55,88.75,33.75,31
+"Micronesia, Fed. Sts.",FSM,East Asia & Pacific,Lower middle income,true,58.75,61.25,2.5,21
+Moldova,MDA,Europe & Central Asia,Upper middle income,true,55.625,90.625,35,32
+Mongolia,MNG,East Asia & Pacific,Upper middle income,true,61.875,90.625,28.75,32
+Montenegro,MNE,Europe & Central Asia,Upper middle income,true,58.125,85,26.875,30
+Morocco,MAR,Middle East & North Africa,Lower middle income,true,38.125,75.625,37.5,26
+Mozambique,MOZ,Sub-Saharan Africa,Low income,true,33.75,79.375,45.625,28
+Myanmar,MMR,East Asia & Pacific,Lower middle income,true,53.75,61.875,8.125,22
+Namibia,NAM,Sub-Saharan Africa,Lower middle income,true,33.75,83.125,49.375,29
+Nepal,NPL,South Asia,Lower middle income,true,39.375,75.625,36.25,26
+Netherlands,NLD,High income: OECD,High income,true,65.625,100,34.375,35
+New Zealand,NZL,High income: OECD,High income,true,60.625,97.5,36.875,34
+Nicaragua,NIC,Latin America & Caribbean,Lower middle income,true,58.75,86.25,27.5,30
+Niger,NER,Sub-Saharan Africa,Low income,true,36.25,53.75,17.5,18
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,true,49.375,69.375,20,24
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,true,61.875,85,23.125,30
+Norway,NOR,High income: OECD,High income,true,63.75,96.875,33.125,34
+Oman,OMN,Middle East & North Africa,High income,true,26.25,48.75,22.5,17
+Pakistan,PAK,South Asia,Lower middle income,true,38.125,58.75,20.625,20
+Palau,PLW,East Asia & Pacific,High income,true,53.75,56.25,2.5,19
+Panama,PAN,Latin America & Caribbean,High income,true,47.5,79.375,31.875,28
+Papua New Guinea,PNG,East Asia & Pacific,Lower middle income,true,48.125,60,11.875,21
+Paraguay,PRY,Latin America & Caribbean,Upper middle income,true,45,94.375,49.375,33
+Peru,PER,Latin America & Caribbean,Upper middle income,true,50,95,45,33
+Philippines,PHL,East Asia & Pacific,Lower middle income,true,34.375,81.875,47.5,28
+Poland,POL,High income: OECD,High income,true,62.5,93.75,31.25,33
+Portugal,PRT,High income: OECD,High income,true,39.375,100,60.625,35
+Puerto Rico (US),PRI,Latin America & Caribbean,High income,false,58.75,83.75,25,29
+Qatar,QAT,Middle East & North Africa,High income,true,29.375,35.625,6.25,12
+Romania,ROU,Europe & Central Asia,High income,true,65,90.625,25.625,32
+Russian Federation,RUS,Europe & Central Asia,High income,true,55.625,73.125,17.5,26
+Rwanda,RWA,Sub-Saharan Africa,Low income,true,44.375,91.875,47.5,32
+Samoa,WSM,East Asia & Pacific,Upper middle income,true,43.125,75,31.875,26
+San Marino,SMR,Europe & Central Asia,High income,true,57.5,91.25,33.75,32
+Saudi Arabia,SAU,Middle East & North Africa,High income,true,23.75,73.75,50,25
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,true,35,69.375,34.375,24
+Serbia,SRB,Europe & Central Asia,Upper middle income,true,67.5,93.75,26.25,33
+Seychelles,SYC,Sub-Saharan Africa,High income,true,51.25,79.375,28.125,28
+Sierra Leone,SLE,Sub-Saharan Africa,Low income,true,31.875,92.5,60.625,32
+Singapore,SGP,East Asia & Pacific,High income,true,51.875,82.5,30.625,29
+Slovak Republic,SVK,High income: OECD,High income,true,58.75,87.5,28.75,31
+Slovenia,SVN,High income: OECD,High income,true,64.375,100,35.625,35
+Solomon Islands,SLB,East Asia & Pacific,Lower middle income,true,48.125,56.875,8.75,20
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,true,32.5,55.625,23.125,19
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,true,25.625,88.125,62.5,31
+South Sudan,SSD,Sub-Saharan Africa,Low income,true,35,73.75,38.75,25
+Spain,ESP,High income: OECD,High income,true,33.75,100,66.25,35
+Sri Lanka,LKA,South Asia,Lower middle income,true,54.375,65.625,11.25,23
+St. Kitts and Nevis,KNA,Latin America & Caribbean,High income,true,58.125,71.25,13.125,25
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,true,43.75,83.75,40,29
+St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income,true,55,68.125,13.125,24
+Sudan,SDN,Sub-Saharan Africa,Low income,true,17.5,32.5,15,11
+Suriname,SUR,Latin America & Caribbean,Upper middle income,true,28.125,85,56.875,30
+Sweden,SWE,High income: OECD,High income,true,71.25,100,28.75,35
+Switzerland,CHE,High income: OECD,High income,true,43.75,94.375,50.625,33
+Syrian Arab Republic,SYR,Middle East & North Africa,Low income,true,26.875,40,13.125,14
+São Tomé and Príncipe,STP,Sub-Saharan Africa,Lower middle income,true,18.75,80.625,61.875,28
+"Taiwan, China",TWN,East Asia & Pacific,High income,false,43.75,91.25,47.5,32
+Tajikistan,TJK,Europe & Central Asia,Lower middle income,true,55.625,78.75,23.125,28
+Tanzania,TZA,Sub-Saharan Africa,Lower middle income,true,58.75,81.25,22.5,28
+Thailand,THA,East Asia & Pacific,Upper middle income,true,51.875,78.125,26.25,27
+Timor-Leste,TLS,East Asia & Pacific,Lower middle income,true,31.875,86.25,54.375,30
+Togo,TGO,Sub-Saharan Africa,Low income,true,25.625,97.5,71.875,34
+Tonga,TON,East Asia & Pacific,Upper middle income,true,50,61.25,11.25,21
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,true,43.125,75,31.875,26
+Tunisia,TUN,Middle East & North Africa,Lower middle income,true,43.75,64.375,20.625,22
+Türkiye,TUR,Europe & Central Asia,Upper middle income,true,45.625,82.5,36.875,29
+Uganda,UGA,Sub-Saharan Africa,Low income,true,46.875,80.625,33.75,28
+Ukraine,UKR,Europe & Central Asia,Upper middle income,true,55.625,85,29.375,30
+United Arab Emirates,ARE,Middle East & North Africa,High income,true,17.5,73.75,56.25,25
+United Kingdom,GBR,High income: OECD,High income,true,51.875,97.5,45.625,34
+United States,USA,High income: OECD,High income,true,66.875,91.25,24.375,32
+Uruguay,URY,Latin America & Caribbean,High income,true,60,88.75,28.75,31
+Uzbekistan,UZB,Europe & Central Asia,Lower middle income,true,53.125,82.5,29.375,29
+Vanuatu,VUT,East Asia & Pacific,Lower middle income,true,41.25,55.625,14.375,19
+"Venezuela, RB",VEN,Latin America & Caribbean,,true,49.375,85,35.625,30
+Viet Nam,VNM,East Asia & Pacific,Lower middle income,true,53.75,88.125,34.375,31
+West Bank and Gaza,PSE,Middle East & North Africa,Lower middle income,false,23.125,26.25,3.125,9
+"Yemen, Rep.",YEM,Middle East & North Africa,Low income,true,23.75,26.875,3.125,9
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,true,46.875,83.75,36.875,29
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,true,36.875,86.875,50,30

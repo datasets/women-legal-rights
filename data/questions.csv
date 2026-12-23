@@ -1,0 +1,36 @@
+question_id,topic,question
+choose_where_to_live,mobility,Can a woman choose where to live in the same way as a man?
+travel_outside_home,mobility,Can a woman travel outside her home in the same way as a man?
+apply_for_passport,mobility,Can a woman apply for a passport in the same way as a man?
+travel_abroad,mobility,Can a woman travel outside the country in the same way as a man?
+get_a_job,workplace,Can a woman get a job in the same way as a man?
+job_discrimination_banned,workplace,Does the law prohibit discrimination in employment based on gender?
+sexual_harassment_law,workplace,Is there legislation on sexual harassment in employment?
+sexual_harassment_penalties,workplace,Are there criminal penalties or civil remedies for sexual harassment in employment?
+equal_pay_law,pay,Does the law mandate equal remuneration for work of equal value?
+work_at_night,pay,Can a woman work at night in the same way as a man?
+work_in_dangerous_job,pay,Can a woman work in a job deemed dangerous in the same way as a man?
+work_in_industrial_job,pay,Can a woman work in an industrial job in the same way as a man?
+no_duty_to_obey_husband,marriage,Is the law free of legal provisions that require a married woman to obey her husband?
+be_head_of_household,marriage,Can a woman be head of household in the same way as a man?
+domestic_violence_law,marriage,Is there legislation specifically addressing domestic violence?
+get_a_divorce,marriage,Can a woman obtain a judgment of divorce in the same way as a man?
+remarry,marriage,Does a woman have the same rights to remarry as a man?
+maternity_leave_14_weeks,parenthood,Is paid leave of at least 14 weeks available to mothers?
+maternity_pay_by_government,parenthood,Does the government administer 100 percent of maternity leave benefits?
+paid_paternity_leave,parenthood,Is there paid leave available to fathers?
+paid_parental_leave,parenthood,Is there paid parental leave?
+pregnancy_dismissal_banned,parenthood,Is dismissal of pregnant workers prohibited?
+credit_discrimination_banned,entrepreneurship,Does the law prohibit discrimination in access to credit based on gender?
+sign_a_contract,entrepreneurship,Can a woman sign a contract in the same way as a man?
+register_a_business,entrepreneurship,Can a woman register a business in the same way as a man?
+open_a_bank_account,entrepreneurship,Can a woman open a bank account in the same way as a man?
+own_property_equally,assets,Do women and men have equal ownership rights to immovable property?
+daughters_inherit_equally,assets,Do sons and daughters have equal rights to inherit assets from their parents?
+widows_inherit_equally,assets,Do male and female surviving spouses have equal rights to inherit assets?
+control_marital_assets_equally,assets,Does the law grant spouses equal administrative authority over assets during marriage?
+unpaid_work_valued,assets,Does the law provide for the valuation of nonmonetary contributions?
+same_full_pension_age,pension,Is the age at which women and men can retire with full pension benefits the same?
+same_partial_pension_age,pension,Is the age at which women and men can retire with partial pension benefits the same?
+same_mandatory_retirement_age,pension,Is the mandatory retirement age for women and men the same?
+childcare_counts_for_pension,pension,Are periods of absence due to childcare accounted for in pension benefits?

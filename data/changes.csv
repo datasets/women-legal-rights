@@ -1,0 +1,94 @@
+country,iso3,from_year,to_year,topic,question_id,question,old_answer,new_answer,reason
+"Egypt, Arab Rep.",EGY,2023,2025,mobility,choose_where_to_live,Can a woman choose where to live in the same way as a man?,true,false,correction
+India,IND,2023,2025,mobility,choose_where_to_live,Can a woman choose where to live in the same way as a man?,true,false,correction
+United Arab Emirates,ARE,2023,2025,mobility,choose_where_to_live,Can a woman choose where to live in the same way as a man?,true,false,new law
+Afghanistan,AFG,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,true,false,correction
+Bahrain,BHR,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,true,false,new law
+Botswana,BWA,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,false,true,new law
+"Congo, Rep.",COG,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,false,true,new law
+Gabon,GAB,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,true,false,new law
+Myanmar,MMR,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,false,true,new law
+Namibia,NAM,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,false,true,new law
+Philippines,PHL,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,false,true,new law
+Seychelles,SYC,2023,2025,mobility,apply_for_passport,Can a woman apply for a passport in the same way as a man?,false,true,new law
+United Arab Emirates,ARE,2023,2025,mobility,travel_abroad,Can a woman travel outside the country in the same way as a man?,true,false,new law
+Angola,AGO,2023,2025,workplace,job_discrimination_banned,Does the law prohibit discrimination in employment based on gender?,true,false,new law
+Afghanistan,AFG,2023,2025,workplace,sexual_harassment_law,Is there legislation on sexual harassment in employment?,true,false,correction
+Mali,MLI,2023,2025,workplace,sexual_harassment_law,Is there legislation on sexual harassment in employment?,false,true,new law
+San Marino,SMR,2023,2025,workplace,sexual_harassment_law,Is there legislation on sexual harassment in employment?,false,true,new law
+Afghanistan,AFG,2023,2025,workplace,sexual_harassment_penalties,Are there criminal penalties or civil remedies for sexual harassment in employment?,true,false,correction
+Argentina,ARG,2023,2025,workplace,sexual_harassment_penalties,Are there criminal penalties or civil remedies for sexual harassment in employment?,false,true,correction
+Lesotho,LSO,2023,2025,workplace,sexual_harassment_penalties,Are there criminal penalties or civil remedies for sexual harassment in employment?,false,true,new law
+Mali,MLI,2023,2025,workplace,sexual_harassment_penalties,Are there criminal penalties or civil remedies for sexual harassment in employment?,false,true,new law
+San Marino,SMR,2023,2025,workplace,sexual_harassment_penalties,Are there criminal penalties or civil remedies for sexual harassment in employment?,false,true,new law
+Bosnia and Herzegovina,BIH,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,true,false,correction
+Burkina Faso,BFA,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,false,true,correction
+"Egypt, Arab Rep.",EGY,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,false,true,new law
+"Gambia, The",GMB,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,false,true,correction
+Kyrgyz Republic,KGZ,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,false,true,new law
+Madagascar,MDG,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,false,true,new law
+Uganda,UGA,2023,2025,pay,equal_pay_law,Does the law mandate equal remuneration for work of equal value?,true,false,correction
+"Egypt, Arab Rep.",EGY,2023,2025,pay,work_at_night,Can a woman work at night in the same way as a man?,false,true,new law
+"Somalia, Fed. Rep.",SOM,2023,2025,pay,work_at_night,Can a woman work at night in the same way as a man?,false,true,new law
+"Egypt, Arab Rep.",EGY,2023,2025,pay,work_in_dangerous_job,Can a woman work in a job deemed dangerous in the same way as a man?,false,true,new law
+Kyrgyz Republic,KGZ,2023,2025,pay,work_in_dangerous_job,Can a woman work in a job deemed dangerous in the same way as a man?,false,true,new law
+Madagascar,MDG,2023,2025,pay,work_in_dangerous_job,Can a woman work in a job deemed dangerous in the same way as a man?,false,true,new law
+Brazil,BRA,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,true,false,correction
+Kyrgyz Republic,KGZ,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,false,true,new law
+Lesotho,LSO,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,false,true,new law
+Madagascar,MDG,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,false,true,new law
+Mauritania,MRT,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,false,true,new law
+Senegal,SEN,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,true,false,correction
+Slovenia,SVN,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,false,true,new law
+"Somalia, Fed. Rep.",SOM,2023,2025,pay,work_in_industrial_job,Can a woman work in an industrial job in the same way as a man?,false,true,new law
+United Arab Emirates,ARE,2023,2025,marriage,no_duty_to_obey_husband,Is the law free of legal provisions that require a married woman to obey her husband?,true,false,new law
+Afghanistan,AFG,2023,2025,marriage,be_head_of_household,Can a woman be head of household in the same way as a man?,true,false,correction
+Mali,MLI,2023,2025,marriage,domestic_violence_law,Is there legislation specifically addressing domestic violence?,false,true,new law
+Guyana,GUY,2023,2025,marriage,get_a_divorce,Can a woman obtain a judgment of divorce in the same way as a man?,false,true,new law
+Nepal,NPL,2023,2025,marriage,get_a_divorce,Can a woman obtain a judgment of divorce in the same way as a man?,true,false,correction
+Japan,JPN,2023,2025,marriage,remarry,Does a woman have the same rights to remarry as a man?,false,true,new law
+Suriname,SUR,2023,2025,marriage,remarry,Does a woman have the same rights to remarry as a man?,false,true,new law
+"Egypt, Arab Rep.",EGY,2023,2025,parenthood,maternity_leave_14_weeks,Is paid leave of at least 14 weeks available to mothers?,false,true,new law
+São Tomé and Príncipe,STP,2023,2025,parenthood,maternity_leave_14_weeks,Is paid leave of at least 14 weeks available to mothers?,true,false,correction
+Belize,BLZ,2023,2025,parenthood,maternity_pay_by_government,Does the government administer 100 percent of maternity leave benefits?,true,false,correction
+Iraq,IRQ,2023,2025,parenthood,maternity_pay_by_government,Does the government administer 100 percent of maternity leave benefits?,false,true,new law
+Oman,OMN,2023,2025,parenthood,maternity_pay_by_government,Does the government administer 100 percent of maternity leave benefits?,false,true,new law
+Saudi Arabia,SAU,2023,2025,parenthood,maternity_pay_by_government,Does the government administer 100 percent of maternity leave benefits?,false,true,new law
+Suriname,SUR,2023,2025,parenthood,maternity_pay_by_government,Does the government administer 100 percent of maternity leave benefits?,false,true,correction
+Afghanistan,AFG,2023,2025,parenthood,paid_paternity_leave,Is there paid leave available to fathers?,true,false,correction
+"Egypt, Arab Rep.",EGY,2023,2025,parenthood,paid_paternity_leave,Is there paid leave available to fathers?,false,true,new law
+Fiji,FJI,2023,2025,parenthood,paid_paternity_leave,Is there paid leave available to fathers?,true,false,correction
+Madagascar,MDG,2023,2025,parenthood,paid_paternity_leave,Is there paid leave available to fathers?,false,true,new law
+"Somalia, Fed. Rep.",SOM,2023,2025,parenthood,paid_paternity_leave,Is there paid leave available to fathers?,false,true,new law
+Iceland,ISL,2023,2025,parenthood,paid_parental_leave,Is there paid parental leave?,true,false,correction
+Jordan,JOR,2023,2025,parenthood,pregnancy_dismissal_banned,Is dismissal of pregnant workers prohibited?,false,true,new law
+Ecuador,ECU,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,false,true,new law
+Fiji,FJI,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,false,true,correction
+Ghana,GHA,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,false,true,correction
+Kuwait,KWT,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,false,true,correction
+Lesotho,LSO,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,false,true,correction
+Mozambique,MOZ,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,true,false,correction
+Nigeria,NGA,2023,2025,entrepreneurship,credit_discrimination_banned,Does the law prohibit discrimination in access to credit based on gender?,false,true,correction
+Afghanistan,AFG,2023,2025,entrepreneurship,sign_a_contract,Can a woman sign a contract in the same way as a man?,true,false,correction
+Afghanistan,AFG,2023,2025,entrepreneurship,register_a_business,Can a woman register a business in the same way as a man?,true,false,correction
+Suriname,SUR,2023,2025,entrepreneurship,register_a_business,Can a woman register a business in the same way as a man?,false,true,new law
+Afghanistan,AFG,2023,2025,entrepreneurship,open_a_bank_account,Can a woman open a bank account in the same way as a man?,true,false,correction
+Afghanistan,AFG,2023,2025,assets,own_property_equally,Do women and men have equal ownership rights to immovable property?,true,false,correction
+Tonga,TON,2023,2025,assets,own_property_equally,Do women and men have equal ownership rights to immovable property?,false,true,correction
+Guinea,GIN,2023,2025,assets,widows_inherit_equally,Do male and female surviving spouses have equal rights to inherit assets?,false,true,correction
+Nepal,NPL,2023,2025,assets,widows_inherit_equally,Do male and female surviving spouses have equal rights to inherit assets?,true,false,correction
+Afghanistan,AFG,2023,2025,assets,control_marital_assets_equally,Does the law grant spouses equal administrative authority over assets during marriage?,true,false,correction
+Antigua and Barbuda,ATG,2023,2025,assets,unpaid_work_valued,Does the law provide for the valuation of nonmonetary contributions?,false,true,correction
+Ghana,GHA,2023,2025,assets,unpaid_work_valued,Does the law provide for the valuation of nonmonetary contributions?,false,true,correction
+Zambia,ZMB,2023,2025,assets,unpaid_work_valued,Does the law provide for the valuation of nonmonetary contributions?,false,true,correction
+South Sudan,SSD,2023,2025,pension,same_full_pension_age,Is the age at which women and men can retire with full pension benefits the same?,false,true,new law
+Switzerland,CHE,2023,2025,pension,same_full_pension_age,Is the age at which women and men can retire with full pension benefits the same?,false,true,new law
+Algeria,DZA,2023,2025,pension,same_partial_pension_age,Is the age at which women and men can retire with partial pension benefits the same?,false,true,correction
+"Iran, Islamic Rep.",IRN,2023,2025,pension,same_partial_pension_age,Is the age at which women and men can retire with partial pension benefits the same?,true,false,correction
+Lao PDR,LAO,2023,2025,pension,same_partial_pension_age,Is the age at which women and men can retire with partial pension benefits the same?,true,false,correction
+Oman,OMN,2023,2025,pension,same_partial_pension_age,Is the age at which women and men can retire with partial pension benefits the same?,true,false,correction
+South Sudan,SSD,2023,2025,pension,same_partial_pension_age,Is the age at which women and men can retire with partial pension benefits the same?,false,true,new law
+Switzerland,CHE,2023,2025,pension,same_partial_pension_age,Is the age at which women and men can retire with partial pension benefits the same?,false,true,new law
+Cambodia,KHM,2023,2025,pension,childcare_counts_for_pension,Are periods of absence due to childcare accounted for in pension benefits?,false,true,correction
+"Iran, Islamic Rep.",IRN,2023,2025,pension,childcare_counts_for_pension,Are periods of absence due to childcare accounted for in pension benefits?,false,true,correction
+Oman,OMN,2023,2025,pension,childcare_counts_for_pension,Are periods of absence due to childcare accounted for in pension benefits?,false,true,new law

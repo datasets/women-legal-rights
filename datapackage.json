@@ -1,0 +1,1343 @@
+{
+  "name": "women-legal-rights",
+  "title": "Women's Legal Rights by Country",
+  "description": "How equal women are to men under the law in 190 countries and territories, from passports to pay, since 1970. That year 40 of them did not let a woman open a bank account the way a man could; now seven don't.",
+  "keywords": [
+    "women's rights by country",
+    "women's legal rights",
+    "gender equality laws",
+    "women business and the law",
+    "domestic violence laws by country",
+    "equal pay laws by country",
+    "maternity leave by country",
+    "gender discrimination laws"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, Women, Business and the Law: historical panel, 1971–2024 report years",
+      "path": "https://wbl.worldbank.org/content/dam/sites/wbl/documents/2024/WBL2024-1-0-Historical-Panel-Data.xlsx"
+    },
+    {
+      "title": "World Bank, Women, Business and the Law 2026, recalculated with the 1.0 method",
+      "path": "https://wbl.worldbank.org/content/dam/sites/wbl/documents/2026/2026-02-26-WBL-2026-1-0-Scores-Values_F.xlsx"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 800,
+    "gate": {
+      "minRows": 190,
+      "key": "iso3",
+      "maxKeyLoss": 0,
+      "resources": {
+        "data/scores.csv": {
+          "minRows": 10450,
+          "key": [
+            "iso3",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/answers.csv": {
+          "minRows": 10450,
+          "key": [
+            "iso3",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/totals.csv": {
+          "minRows": 1925,
+          "key": [
+            "year",
+            "question_id"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/questions.csv": {
+          "minRows": 35,
+          "key": "question_id",
+          "maxKeyLoss": 0
+        },
+        "data/changes.csv": {
+          "minRows": 93,
+          "key": [
+            "iso3",
+            "to_year",
+            "question_id"
+          ],
+          "dateField": "to_year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/summary.csv",
+      "name": "summary",
+      "title": "Score in 1970 and now, one row per country",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, named as the World Bank names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO country code. Kosovo has no official one, so it uses XKX, as in the World Bank's own databases.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Bank region in its newest file. Rich OECD members are a group of their own, 'High income: OECD'."
+          },
+          {
+            "name": "income_group",
+            "type": "string",
+            "description": "World Bank income group in its newest file. Blank for Ethiopia and Venezuela, which it leaves unclassified."
+          },
+          {
+            "name": "un_member",
+            "type": "boolean",
+            "description": "true for United Nations member states; false for Hong Kong, Kosovo, Puerto Rico, Taiwan, and West Bank and Gaza."
+          },
+          {
+            "name": "score_1970",
+            "type": "number",
+            "description": "Overall score for 1970, 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "latest_score",
+            "type": "number",
+            "description": "Overall score for the newest year in the dataset, 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "change_since_1970",
+            "type": "number",
+            "description": "Latest score minus the 1970 score, in points."
+          },
+          {
+            "name": "latest_yes_answers",
+            "type": "integer",
+            "description": "How many of the 35 questions are answered yes in the newest year.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 35
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/scores.csv",
+      "name": "scores",
+      "title": "Overall and topic scores, one row per country and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, named as the World Bank names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO country code. Kosovo has no official one, so it uses XKX, as in the World Bank's own databases.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the laws describe, which is the World Bank's report year minus one: its 2024 report is 2023 here. No figures exist for 2024.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "description": "Overall score, 0 to 100: the plain average of the eight topic scores. 100 means a yes to all 35 questions.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "mobility",
+            "type": "number",
+            "description": "Share of the 4 questions on moving home, going out, passports and travel abroad answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "workplace",
+            "type": "number",
+            "description": "Share of the 4 questions on getting a job, discrimination and sexual harassment answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pay",
+            "type": "number",
+            "description": "Share of the 4 questions on equal pay and limits on night, dangerous and industrial work answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "marriage",
+            "type": "number",
+            "description": "Share of the 5 questions on obedience, head of household, domestic violence, divorce and remarriage answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "parenthood",
+            "type": "number",
+            "description": "Share of the 5 questions on maternity, paternity and parental leave, and dismissal in pregnancy answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "entrepreneurship",
+            "type": "number",
+            "description": "Share of the 4 questions on credit, contracts, registering a business and bank accounts answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "assets",
+            "type": "number",
+            "description": "Share of the 5 questions on property, inheritance, joint assets and unpaid work answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pension",
+            "type": "number",
+            "description": "Share of the 4 questions on retirement ages and time off for childcare answered yes, as a score from 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/answers.csv",
+      "name": "answers",
+      "title": "The 35 yes-or-no answers, one row per country and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, named as the World Bank names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO country code. Kosovo has no official one, so it uses XKX, as in the World Bank's own databases.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the laws describe, which is the World Bank's report year minus one: its 2024 report is 2023 here. No figures exist for 2024.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "choose_where_to_live",
+            "type": "boolean",
+            "description": "Can a woman choose where to live in the same way as a man? true is yes."
+          },
+          {
+            "name": "travel_outside_home",
+            "type": "boolean",
+            "description": "Can a woman travel outside her home in the same way as a man? true is yes."
+          },
+          {
+            "name": "apply_for_passport",
+            "type": "boolean",
+            "description": "Can a woman apply for a passport in the same way as a man? true is yes."
+          },
+          {
+            "name": "travel_abroad",
+            "type": "boolean",
+            "description": "Can a woman travel outside the country in the same way as a man? true is yes."
+          },
+          {
+            "name": "get_a_job",
+            "type": "boolean",
+            "description": "Can a woman get a job in the same way as a man? true is yes."
+          },
+          {
+            "name": "job_discrimination_banned",
+            "type": "boolean",
+            "description": "Does the law prohibit discrimination in employment based on gender? true is yes."
+          },
+          {
+            "name": "sexual_harassment_law",
+            "type": "boolean",
+            "description": "Is there legislation on sexual harassment in employment? true is yes."
+          },
+          {
+            "name": "sexual_harassment_penalties",
+            "type": "boolean",
+            "description": "Are there criminal penalties or civil remedies for sexual harassment in employment? true is yes."
+          },
+          {
+            "name": "equal_pay_law",
+            "type": "boolean",
+            "description": "Does the law mandate equal remuneration for work of equal value? true is yes."
+          },
+          {
+            "name": "work_at_night",
+            "type": "boolean",
+            "description": "Can a woman work at night in the same way as a man? true is yes."
+          },
+          {
+            "name": "work_in_dangerous_job",
+            "type": "boolean",
+            "description": "Can a woman work in a job deemed dangerous in the same way as a man? true is yes."
+          },
+          {
+            "name": "work_in_industrial_job",
+            "type": "boolean",
+            "description": "Can a woman work in an industrial job in the same way as a man? true is yes."
+          },
+          {
+            "name": "no_duty_to_obey_husband",
+            "type": "boolean",
+            "description": "Is the law free of legal provisions that require a married woman to obey her husband? true is yes."
+          },
+          {
+            "name": "be_head_of_household",
+            "type": "boolean",
+            "description": "Can a woman be head of household in the same way as a man? true is yes."
+          },
+          {
+            "name": "domestic_violence_law",
+            "type": "boolean",
+            "description": "Is there legislation specifically addressing domestic violence? true is yes."
+          },
+          {
+            "name": "get_a_divorce",
+            "type": "boolean",
+            "description": "Can a woman obtain a judgment of divorce in the same way as a man? true is yes."
+          },
+          {
+            "name": "remarry",
+            "type": "boolean",
+            "description": "Does a woman have the same rights to remarry as a man? true is yes."
+          },
+          {
+            "name": "maternity_leave_14_weeks",
+            "type": "boolean",
+            "description": "Is paid leave of at least 14 weeks available to mothers? true is yes."
+          },
+          {
+            "name": "maternity_pay_by_government",
+            "type": "boolean",
+            "description": "Does the government administer 100 percent of maternity leave benefits? true is yes."
+          },
+          {
+            "name": "paid_paternity_leave",
+            "type": "boolean",
+            "description": "Is there paid leave available to fathers? true is yes."
+          },
+          {
+            "name": "paid_parental_leave",
+            "type": "boolean",
+            "description": "Is there paid parental leave? true is yes."
+          },
+          {
+            "name": "pregnancy_dismissal_banned",
+            "type": "boolean",
+            "description": "Is dismissal of pregnant workers prohibited? true is yes."
+          },
+          {
+            "name": "credit_discrimination_banned",
+            "type": "boolean",
+            "description": "Does the law prohibit discrimination in access to credit based on gender? true is yes."
+          },
+          {
+            "name": "sign_a_contract",
+            "type": "boolean",
+            "description": "Can a woman sign a contract in the same way as a man? true is yes."
+          },
+          {
+            "name": "register_a_business",
+            "type": "boolean",
+            "description": "Can a woman register a business in the same way as a man? true is yes."
+          },
+          {
+            "name": "open_a_bank_account",
+            "type": "boolean",
+            "description": "Can a woman open a bank account in the same way as a man? true is yes."
+          },
+          {
+            "name": "own_property_equally",
+            "type": "boolean",
+            "description": "Do women and men have equal ownership rights to immovable property? true is yes."
+          },
+          {
+            "name": "daughters_inherit_equally",
+            "type": "boolean",
+            "description": "Do sons and daughters have equal rights to inherit assets from their parents? true is yes."
+          },
+          {
+            "name": "widows_inherit_equally",
+            "type": "boolean",
+            "description": "Do male and female surviving spouses have equal rights to inherit assets? true is yes."
+          },
+          {
+            "name": "control_marital_assets_equally",
+            "type": "boolean",
+            "description": "Does the law grant spouses equal administrative authority over assets during marriage? true is yes."
+          },
+          {
+            "name": "unpaid_work_valued",
+            "type": "boolean",
+            "description": "Does the law provide for the valuation of nonmonetary contributions? true is yes."
+          },
+          {
+            "name": "same_full_pension_age",
+            "type": "boolean",
+            "description": "Is the age at which women and men can retire with full pension benefits the same? true is yes."
+          },
+          {
+            "name": "same_partial_pension_age",
+            "type": "boolean",
+            "description": "Is the age at which women and men can retire with partial pension benefits the same? true is yes."
+          },
+          {
+            "name": "same_mandatory_retirement_age",
+            "type": "boolean",
+            "description": "Is the mandatory retirement age for women and men the same? true is yes."
+          },
+          {
+            "name": "childcare_counts_for_pension",
+            "type": "boolean",
+            "description": "Are periods of absence due to childcare accounted for in pension benefits? true is yes."
+          },
+          {
+            "name": "maternity_leave_days",
+            "type": "integer",
+            "description": "Paid maternity leave set by law, in days. Not scored.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "paternity_leave_days",
+            "type": "integer",
+            "description": "Paid paternity leave set by law, in days. Not scored.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "parental_leave_days_shared",
+            "type": "integer",
+            "description": "Paid parental leave the parents can share, in days. Not scored.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "parental_leave_days_mother",
+            "type": "integer",
+            "description": "Paid parental leave reserved for the mother, in days. Not scored.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "parental_leave_days_father",
+            "type": "integer",
+            "description": "Paid parental leave reserved for the father, in days. Not scored.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/questions.csv",
+      "name": "questions",
+      "title": "What each answer column asks, in the World Bank's words",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "question_id"
+        ],
+        "fields": [
+          {
+            "name": "question_id",
+            "type": "string",
+            "description": "Name of the column in answers.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "Topic the question counts towards.",
+            "constraints": {
+              "enum": [
+                "mobility",
+                "workplace",
+                "pay",
+                "marriage",
+                "parenthood",
+                "entrepreneurship",
+                "assets",
+                "pension"
+              ]
+            }
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "The question as the World Bank words it. A yes always counts in favour of women's equality."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/totals.csv",
+      "name": "totals",
+      "title": "How many countries answer yes to each question, by year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "question_id"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the laws describe, which is the World Bank's report year minus one: its 2024 report is 2023 here. No figures exist for 2024.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "question_id",
+            "type": "string",
+            "description": "Name of the column in answers.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "Topic the question counts towards.",
+            "constraints": {
+              "enum": [
+                "mobility",
+                "workplace",
+                "pay",
+                "marriage",
+                "parenthood",
+                "entrepreneurship",
+                "assets",
+                "pension"
+              ]
+            }
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "The question as the World Bank words it."
+          },
+          {
+            "name": "countries_yes",
+            "type": "integer",
+            "description": "Countries and territories, out of 190, where the answer is yes.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 190
+            }
+          },
+          {
+            "name": "countries_no",
+            "type": "integer",
+            "description": "Countries and territories, out of 190, where the answer is no.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 190
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/changes.csv",
+      "name": "changes",
+      "title": "Answers that changed between 2023 and 2025: new laws and corrections",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "iso3",
+          "to_year",
+          "question_id"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, named as the World Bank names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO country code. Kosovo has no official one, so it uses XKX, as in the World Bank's own databases.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "from_year",
+            "type": "year",
+            "description": "Year of the old answer."
+          },
+          {
+            "name": "to_year",
+            "type": "year",
+            "description": "Year of the new answer."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "Topic the question counts towards.",
+            "constraints": {
+              "enum": [
+                "mobility",
+                "workplace",
+                "pay",
+                "marriage",
+                "parenthood",
+                "entrepreneurship",
+                "assets",
+                "pension"
+              ]
+            }
+          },
+          {
+            "name": "question_id",
+            "type": "string",
+            "description": "Name of the column in answers.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "The question as the World Bank words it."
+          },
+          {
+            "name": "old_answer",
+            "type": "boolean",
+            "description": "Answer in from_year. true is yes."
+          },
+          {
+            "name": "new_answer",
+            "type": "boolean",
+            "description": "Answer in to_year. true is yes."
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "'new law' where the law changed; 'correction' where the World Bank decided its earlier answer was wrong. Earlier years still show the old answer.",
+            "constraints": {
+              "enum": [
+                "new law",
+                "correction"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "three-laws",
+      "title": "In 1970 no country had a domestic violence law. Now 166 of 190 do",
+      "description": "Countries and territories with each kind of law, by year. The first domestic violence law counted is Ireland's act of 1981. Laws on sexual harassment at work have spread from two countries to 152, most of them since 2000. Laws requiring equal pay for work of equal value lag behind, at 101. There are no figures for 2024.",
+      "resources": [
+        "totals"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "view": {
+          "stroke": null
+        },
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "question_id",
+              "oneOf": [
+                "domestic_violence_law",
+                "sexual_harassment_law",
+                "equal_pay_law"
+              ]
+            }
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.countries_yes)",
+            "as": "n"
+          },
+          {
+            "calculate": "datum.question_id === 'domestic_violence_law' ? 'Domestic violence' : datum.question_id === 'equal_pay_law' ? 'Equal pay' : 'Harassment at work'",
+            "as": "law"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "lastyr"
+              }
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d",
+              "values": [
+                1970,
+                1980,
+                1990,
+                2000,
+                2010,
+                2020
+              ],
+              "grid": false
+            },
+            "scale": {
+              "nice": false,
+              "domainMin": 1970
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "title": "Countries with the law, out of 190",
+            "axis": {
+              "values": [
+                0,
+                50,
+                100,
+                150,
+                190
+              ]
+            },
+            "scale": {
+              "domain": [
+                0,
+                190
+              ],
+              "nice": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 3
+            },
+            "encoding": {
+              "color": {
+                "field": "law",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Domestic violence",
+                    "Harassment at work",
+                    "Equal pay"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "law",
+                  "title": "Law on"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "n",
+                  "title": "Countries"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === datum.lastyr"
+              },
+              {
+                "calculate": "datum.yr + 6",
+                "as": "pad"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "opacity": 0
+            },
+            "encoding": {
+              "x": {
+                "field": "pad",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === datum.lastyr"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "field": "n",
+                "type": "quantitative"
+              },
+              "color": {
+                "field": "law",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Domestic violence",
+                    "Harassment at work",
+                    "Equal pay"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.question_id === 'domestic_violence_law' && datum.yr === 2013 || datum.question_id === 'sexual_harassment_law' && datum.yr === 2004"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -9,
+              "dy": -4,
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "field": "law"
+              },
+              "color": {
+                "field": "law",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Domestic violence",
+                    "Harassment at work",
+                    "Equal pay"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.question_id === 'equal_pay_law' && datum.yr === 1979"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -14,
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "field": "law"
+              },
+              "color": {
+                "field": "law",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Domestic violence",
+                    "Harassment at work",
+                    "Equal pay"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "same-way-as-a-man",
+      "title": "13 of 14 legal limits on women are rarer than in 1970. Travel abroad is still limited in 11 countries",
+      "description": "Countries and territories, out of 190, where the law doesn't let a woman do something in the same way as a man. Dark dots are 2025, grey dots 1970. Limits on opening a bank account went from 40 countries to 7. On travel abroad the count is 11 in both years, after a low of 8 in 2020 and 2021.",
+      "resources": [
+        "totals"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "view": {
+          "stroke": null
+        },
+        "width": "container",
+        "height": {
+          "step": 27
+        },
+        "transform": [
+          {
+            "filter": {
+              "field": "question_id",
+              "oneOf": [
+                "remarry",
+                "work_in_industrial_job",
+                "get_a_divorce",
+                "work_in_dangerous_job",
+                "choose_where_to_live",
+                "be_head_of_household",
+                "apply_for_passport",
+                "get_a_job",
+                "work_at_night",
+                "travel_outside_home",
+                "travel_abroad",
+                "open_a_bank_account",
+                "register_a_business",
+                "sign_a_contract"
+              ]
+            }
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.countries_no)",
+            "as": "n"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "lastyr"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === 1970 || datum.yr === datum.lastyr"
+          },
+          {
+            "calculate": "datum.question_id === 'remarry' ? 'Remarry' : datum.question_id === 'work_in_industrial_job' ? 'Work in an industrial job' : datum.question_id === 'get_a_divorce' ? 'Get a divorce' : datum.question_id === 'work_in_dangerous_job' ? 'Work in a dangerous job' : datum.question_id === 'choose_where_to_live' ? 'Choose where to live' : datum.question_id === 'be_head_of_household' ? 'Be head of household' : datum.question_id === 'apply_for_passport' ? 'Apply for a passport' : datum.question_id === 'get_a_job' ? 'Get a job' : datum.question_id === 'work_at_night' ? 'Work at night' : datum.question_id === 'travel_outside_home' ? 'Travel outside the home' : datum.question_id === 'travel_abroad' ? 'Travel abroad' : datum.question_id === 'open_a_bank_account' ? 'Open a bank account' : datum.question_id === 'register_a_business' ? 'Register a business' : datum.question_id === 'sign_a_contract' ? 'Sign a contract' : datum.question_id",
+            "as": "act"
+          },
+          {
+            "calculate": "datum.yr === 1970 ? datum.n : 0",
+            "as": "a"
+          },
+          {
+            "calculate": "datum.yr === 1970 ? 0 : datum.n",
+            "as": "b"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "max",
+                "field": "a",
+                "as": "then"
+              },
+              {
+                "op": "max",
+                "field": "b",
+                "as": "now"
+              },
+              {
+                "op": "max",
+                "field": "lastyr",
+                "as": "lastyr"
+              }
+            ],
+            "groupby": [
+              "act"
+            ]
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "now",
+                "as": "top"
+              }
+            ]
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "act",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "now",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 200,
+              "labelPadding": 22
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "rule",
+              "strokeWidth": 3,
+              "color": "#e2e5ea"
+            },
+            "encoding": {
+              "x": {
+                "field": "now",
+                "type": "quantitative",
+                "title": "Countries with the limit, out of 190",
+                "axis": {
+                  "grid": false,
+                  "values": [
+                    0,
+                    25,
+                    50,
+                    75,
+                    100,
+                    125
+                  ]
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    145
+                  ],
+                  "nice": false
+                }
+              },
+              "x2": {
+                "field": "then"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 110,
+              "opacity": 1,
+              "color": "#b6bcc6"
+            },
+            "encoding": {
+              "x": {
+                "field": "then",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 110,
+              "opacity": 1,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "now",
+                "type": "quantitative"
+              },
+              "tooltip": [
+                {
+                  "field": "act",
+                  "title": "Right"
+                },
+                {
+                  "field": "then",
+                  "title": "Countries in 1970"
+                },
+                {
+                  "field": "now",
+                  "title": "Countries now"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.then !== datum.now"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "fontSize": 12,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "then",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "then",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.then === datum.now"
+              },
+              {
+                "calculate": "datum.then + ' in 1970 too'",
+                "as": "same"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "fontSize": 12,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "then",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "same"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -10,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "now",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "now",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.now === datum.top"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -14,
+              "fontSize": 12,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "then",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "1970"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.now === datum.top"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -14,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "now",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lastyr",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
