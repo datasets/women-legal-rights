@@ -42,3 +42,5 @@ E2
 - 93 changes from 2023 to 2025: 50 by new law (44 for women, 6 against: UAE three, Angola, Bahrain, Gabon one each) and 43 corrections (17 up, 26 down). The build checks that this list matches every difference between the two files.
 - Cross-check: all 10,450 overall scores and 83,600 topic scores are recomputed from the answers and match.
 - The 2026 file's About sheet says its data is "current as of October 1, 2026", but the file is dated February 2026 and the same sheet counts reforms up to October 1, 2025. Read here as 1 October 2025.
+
+The 2026 file says "current as of October 1, 2026", but its changes run to 1 October 2025; read here as 2025.
